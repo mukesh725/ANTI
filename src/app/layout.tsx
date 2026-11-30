@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { ClientLayoutWrapper } from "@/components/ClientLayoutWrapper";
 import { getCmsData } from "@/lib/cms";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 import { headers } from "next/headers";
 
@@ -282,6 +283,7 @@ export default async function RootLayout({
         <ClientLayoutWrapper cmsData={cmsData}>
           {children}
         </ClientLayoutWrapper>
+        <SpeedInsights />
       </body>
     </html>
   );
